@@ -1,0 +1,111 @@
+.section {
+  padding: clamp(80px, 11vw, 140px) 0;
+  background: var(--ink);
+  color: var(--bg);
+  text-align: center;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+}
+
+.title em {
+  color: var(--gold);
+}
+
+.sub {
+  max-width: 46ch;
+  margin-top: 20px;
+  color: rgba(250, 246, 238, 0.7);
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 44px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 290px;
+  padding: 18px 26px;
+  border: 1px solid rgba(250, 246, 238, 0.2);
+  border-radius: 999px;
+  text-align: left;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.option:first-child {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+.option:hover {
+  border-color: var(--bg);
+}
+
+.option:first-child:hover {
+  background: var(--red-dark);
+  border-color: var(--red-dark);
+}
+
+.option svg {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.option strong {
+  display: block;
+  font-weight: 600;
+}
+
+.option small {
+  display: block;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.call {
+  margin-top: 28px;
+  color: rgba(250, 246, 238, 0.7);
+}
+
+.call a {
+  color: var(--bg);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.address {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(250, 246, 238, 0.15);
+  font-style: normal;
+  font-size: 0.9rem;
+  color: rgba(250, 246, 238, 0.6);
+}
+
+.address a {
+  color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .option {
+    width: 100%;
+    min-width: 0;
+  }
+}

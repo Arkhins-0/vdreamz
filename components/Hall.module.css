@@ -1,0 +1,36 @@
+.band {
+  position: relative;
+  height: clamp(320px, 52vw, 620px);
+  margin: 0;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.band img {
+  object-fit: cover;
+}
+
+/* a soft shade at the bottom so the line reads on the photo */
+.band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 14, 12, 0.85), rgba(20, 14, 12, 0.35) 45%, rgba(20, 14, 12, 0) 75%);
+}
+
+.caption {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: clamp(28px, 5vw, 56px);
+  width: var(--wrap);
+  margin: 0 auto;
+  font: 400 clamp(1.6rem, 3.6vw, 2.8rem)/1.15 var(--serif);
+  color: var(--bg);
+}
+
+.caption span {
+  font-style: italic;
+  color: var(--gold);
+}

@@ -1,0 +1,80 @@
+.hero {
+  padding: clamp(48px, 8vw, 96px) 0 0;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(40px, 6vw, 88px);
+}
+
+.title {
+  font-size: clamp(3rem, 7vw, 5.4rem);
+}
+
+.lede {
+  max-width: 34ch;
+  margin-top: 24px;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+/* an arch, like a doorway: the one shaped element on the page */
+.photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 999px 999px 8px 8px;
+  background: var(--bg-2);
+}
+
+.photo img {
+  object-fit: cover;
+}
+
+.facts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 40px;
+  margin-top: clamp(56px, 8vw, 96px);
+  padding: 22px 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.facts li::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 0 12px 2px 0;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+@media (max-width: 860px) {
+  .inner {
+    grid-template-columns: 1fr;
+  }
+  .photo {
+    aspect-ratio: 4 / 3;
+    border-radius: 200px 200px 8px 8px;
+  }
+  .facts {
+    justify-content: flex-start;
+    flex-direction: column;
+  }
+}
