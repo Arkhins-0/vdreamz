@@ -18,6 +18,12 @@ export default function Footer() {
         <p>
           © {year} {site.name}
         </p>
+        <a href="https://arkhins.com" target="_blank" rel="noopener" className={s.credit}>
+          Built by
+          {/* eslint-disable-next-line @next/next/no-img-element -- an 18px mark, no need for next/image */}
+          <img src="/arkhins.svg" alt="" width={18} height={18} className={s.mark} />
+          <strong>Arkhins Studio</strong>
+        </a>
       </div>
     </footer>
   );
